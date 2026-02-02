@@ -1,4 +1,41 @@
 {
-  "name": "eduttok",
-  "displayName": "eduttok"
+  "expo": {
+    "name": "에듀똑",
+    "slug": "eduttok",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "eduttok",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#7ecec4"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.eduttok.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#7ecec4"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.eduttok.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-web-browser",
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
 }
